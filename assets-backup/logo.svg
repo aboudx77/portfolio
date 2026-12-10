@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs>
+    <linearGradient id="logoBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#141824"/>
+      <stop offset="100%" stop-color="#0A0E18"/>
+    </linearGradient>
+    <linearGradient id="tealGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#14B8A6"/>
+      <stop offset="100%" stop-color="#0D5C54"/>
+    </linearGradient>
+  </defs>
+  <!-- Background Badge with Precision Border -->
+  <rect x="4" y="4" width="112" height="112" rx="26" fill="url(#logoBg)" stroke="#14B8A6" stroke-width="2" stroke-opacity="0.35"/>
+  
+  <!-- Architectural Grid Guidelines -->
+  <line x1="20" y1="60" x2="100" y2="60" stroke="#334155" stroke-width="0.8" stroke-dasharray="3 4"/>
+  <line x1="60" y1="20" x2="60" y2="100" stroke="#334155" stroke-width="0.8" stroke-dasharray="3 4"/>
+
+  <!-- Corner Reticle Marks -->
+  <path d="M14 22h4M16 20v4 M106 22h-4M104 20v4 M14 98h4M16 96v4 M106 98h-4M104 96v4" stroke="#14B8A6" stroke-width="1.8" stroke-linecap="round"/>
+
+  <!-- Outer Architectural 'A' Chevron -->
+  <path d="M30 86L60 28L90 86" stroke="#F4F7FC" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Structural Crossbar -->
+  <path d="M42 66h36" stroke="#F4F7FC" stroke-width="5.5" stroke-linecap="round"/>
+
+  <!-- Inner Dynamic 'A' / Microservice Caret -->
+  <path d="M60 44L75 74M60 44L45 74" stroke="url(#tealGrad)" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Central Sync Node -->
+  <circle cx="60" cy="52" r="4.5" fill="#14B8A6"/>
+</svg>

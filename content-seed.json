@@ -1,0 +1,701 @@
+{
+  "version": "2.0.0",
+  "lastUpdated": "2026-11-26T20:16:27.497Z",
+  "profile": {
+    "name": "Abdullah Alahmad",
+    "nameLocalized": {
+      "en": "Abdullah Alahmad",
+      "ar": "عبد الله الأحمد",
+      "tr": "Abdullah Alahmad"
+    },
+    "title": {
+      "en": "Full-Stack Engineer & Web Systems Developer",
+      "ar": "مطور برمجيات شامل ومهندس نظم ويب",
+      "tr": "Full-Stack Mühendis ve Web Sistemleri Geliştiricisi"
+    },
+    "bio": {
+      "en": "I engineer full-stack web applications and robust digital platforms—combining clean, maintainable backend architecture and reliable databases with responsive, tactile interfaces and native multi-language support (RTL/LTR).",
+      "ar": "أقوم بهندسة وبناء تطبيقات ويب متكاملة وحلول برمجية موثوقة؛ أجمع بين بناء أنظمة خلفية نظيفة وقواعد بيانات مستقرة، وتطوير واجهات مستخدم سريعة وتفاعلية مع دعم كامل للغات والاتجاهين (RTL/LTR).",
+      "tr": "Uçtan uca web uygulamaları ve güvenilir dijital platformlar geliştiriyorum; temiz arka uç mimarisi ve sağlam veritabanlarını, hızlı ve duyarlı kullanıcı arayüzleri ve tam çok dilli (RTL/LTR) destekle birleştiriyorum."
+    },
+    "about": {
+      "en": "I'm Abdullah Alahmad, a Computer Engineer and Full-Stack Web Developer based in Turkey, graduated from Tokat Gaziosmanpaşa University with a B.Sc. in Computer Engineering, specializing in modern, high-quality web applications.",
+      "ar": "أنا عبد الله الأحمد، مهندس حاسوب ومطور برمجيات شامل مقيم في تركيا، تخرجت من جامعة توكات غازي عثمان باشا (Tokat Gaziosmanpaşa University) حاملاً بكالوريوس في هندسة الحاسوب، متخصصاً في بناء تطبيقات ونظم الويب الحديثة.",
+      "tr": "Ben Abdullah Alahmad, Tokat Gaziosmanpaşa Üniversitesi Bilgisayar Mühendisliği mezunuyum. Türkiye merkezli olarak modern, güvenilir ve yüksek kaliteli uçtan uca web uygulamaları geliştiriyorum."
+    },
+    "education": {
+      "institution": "Tokat Gaziosmanpaşa University, Turkey",
+      "degree": {
+        "en": "B.Sc. Computer Engineering",
+        "ar": "بكالوريوس هندسة الحاسوب",
+        "tr": "Bilgisayar Mühendisliği Lisans"
+      }
+    },
+    "contacts": {
+      "email": "abdulllahadnann@gmail.com",
+      "phone": "+905343584197",
+      "whatsapp": "+905343584197",
+      "whatsappUrl": "https://wa.me/905343584197",
+      "location": {
+        "en": "Turkey · Open to Remote (Worldwide)",
+        "ar": "الشرق الأوسط / عالمياً (عن بُعد)",
+        "tr": "Orta Doğu / Uzaktan (Global)"
+      },
+      "github": "https://github.com/abdullah-alahmad",
+      "linkedin": "https://linkedin.com/in/abdullah-alahmad"
+    },
+    "cv": {
+      "filename": "Abdullah_Alahmad_CV.pdf",
+      "backupPath": "assets-backup/Abdullah_Alahmad_CV.pdf"
+    },
+    "stats": {
+      "yearsOfExperience": "4+",
+      "projectsDelivered": "25+",
+      "technologiesMastered": "15+"
+    },
+    "coreStrengths": {
+      "en": [
+        {
+          "title": "End-to-End Web Development",
+          "desc": "Building complete digital platforms from scratch, cleanly linking interactive client interfaces with robust server APIs and relational databases."
+        },
+        {
+          "title": "Fast & Tactile UI Performance",
+          "desc": "Optimizing page speeds, client caching, and real-time state synchronization to deliver fluid, instantaneous user interactions."
+        },
+        {
+          "title": "Secure & Resilient Backends",
+          "desc": "Designing secure RESTful and GraphQL APIs, granular role-based access control (RBAC), and strict data validation for high stability."
+        },
+        {
+          "title": "Responsive & Bi-directional (RTL/LTR)",
+          "desc": "Crafting fully responsive, accessible web layouts with native, pixel-accurate parity across both Arabic (RTL) and English (LTR)."
+        }
+      ],
+      "ar": [
+        {
+          "title": "تطوير ويب شامل ومتكامل",
+          "desc": "بناء المنصات الرقمية من الصفر، والربط المتين بين واجهات المستخدم التفاعلية والخدمات الخلفية وقواعد البيانات."
+        },
+        {
+          "title": "واجهات سريعة واستجابة فورية",
+          "desc": "تحسين سرعة التحميل والتفاعل، والاعتماد على الذاكرة المؤقتة وبث البيانات اللحظي لتجربة تصفح سلسة ومباشرة."
+        },
+        {
+          "title": "أنظمة خلفية آمنة ومستقرة",
+          "desc": "تصميم واجهات برمجية آمنة (APIs)، وإدارة الصلاحيات بدقة (RBAC)، والتحقق الصارم من صحة البيانات لحماية النظام."
+        },
+        {
+          "title": "تصميم متجاوب ودعم ثنائي (RTL/LTR)",
+          "desc": "واجهات عصرية متجاوبة بالكامل مع كافة الشاشات والأجهزة، مع دعم متكافئ للغتين العربية والإنجليزية دون انكسار."
+        }
+      ],
+      "tr": [
+        {
+          "title": "Uçtan Uca Web Geliştirme",
+          "desc": "Sıfırdan eksiksiz dijital platformlar inşa etmek; dinamik ön yüz arayüzlerini güvenilir sunucu API'leri ve veritabanlarıyla sorunsuz bağlamak."
+        },
+        {
+          "title": "Hızlı ve Duyarlı Arayüzler",
+          "desc": "Sayfa yükleme hızlarını optimize etmek, akıcı etkileşimler ve gecikmesiz kullanıcı deneyimi sunmak."
+        },
+        {
+          "title": "Güvenli ve Kararlı Arka Uç",
+          "desc": "Güvenli RESTful ve GraphQL API'ler tasarlamak, katı rol yetkilendirmesi (RBAC) ve veri doğrulama protokolleri uygulamak."
+        },
+        {
+          "title": "Duyarlı ve Çift Yönlü (RTL/LTR) Tasarım",
+          "desc": "Tüm cihazlarda kusursuz çalışan, Arapça (RTL) ve İngilizce (LTR) dillerinde kırılmayan uyumlu arayüzler."
+        }
+      ]
+    }
+  },
+  "projects": [
+    {
+      "id": "proj_atolye_adim",
+      "title": {
+        "en": "ATÖLYE ADIM — Luxury Handcrafted Footwear Store",
+        "ar": "ATÖLYE ADIM — متجر أحذية جلدية فاخرة",
+        "tr": "ATÖLYE ADIM — Lüks El Yapımı Ayakkabı Mağazası"
+      },
+      "category": {
+        "en": "Full-Stack E-Commerce",
+        "ar": "تجارة إلكترونية متكاملة",
+        "tr": "Full-Stack E-Ticaret"
+      },
+      "role": {
+        "en": "Bilingual E-Commerce Architecture (TR / EN)",
+        "ar": "منصة تجارة إلكترونية ثنائية اللغة (TR / EN)",
+        "tr": "Çift Dilli E-Ticaret Mimarisi (TR / EN)"
+      },
+      "summary": {
+        "en": "End-to-end luxury leather footwear storefront built with Next.js App Router and TypeScript. Features an authoritative integer-kuruş TRY pricing engine, HMAC-SHA256 verified 3D Secure webhook flow, dynamic Turkish legal contracts (KVKK & Distance Sales), an admin backoffice with Excel/CSV bulk catalog import, and formula-safe Aras Kargo CSV shipping export.",
+        "ar": "متجر إلكتروني متكامل للأحذية الجلدية المصنوعة يدوياً مبني بـ Next.js App Router وTypeScript. يتضمن محرك تسعير خادمي بالليرة التركية (بوحدة القرش لمنع أخطاء الفواصل)، تدفق دفع 3D Secure مؤمّن بـ HMAC-SHA256، عقوداً قانونية تركية ديناميكية (KVKK وMesafeli Satış)، لوحة تحكم لإدارة المخزون واستيراد Excel، وتصدير شحنات Aras Kargo CSV محمياً من حقن المعادلات.",
+        "tr": "Next.js App Router ve TypeScript ile geliştirilmiş tam kapsamlı ayakkabı e-ticaret sistemi. Kuruş tabanlı sunucu tarafı fiyatlandırma motoru, HMAC-SHA256 imzalı 3D Secure webhook akışı, dinamik Mesafeli Satış & KVKK sözleşmeleri, Excel/CSV toplu katalog içe aktarma özellikli yönetim paneli ve formül enjeksiyonuna karşı korumalı Aras Kargo CSV ihracatı içerir."
+      },
+      "challenge": {
+        "en": "Eliminating floating-point pricing drift in TRY retail transactions, preventing concurrent checkout overselling across EU 36–45 color-size SKUs, and complying with Turkish e-commerce legal mandates and Aras Kargo batch CSV formatting.",
+        "ar": "منع أخطاء الفواصل العشرية في تسعير الليرة التركية، وتجنب البيع الزائد للمخزون عبر مقاسات وألوان متعددة أثناء الدفع المتزامن، مع الالتزام بالمتطلبات القانونية التركية وتصدير شحنات Aras Kargo بأمان.",
+        "tr": "TRY perakende işlemlerinde kayan nokta fiyat hatalarını ortadan kaldırmak, çoklu beden/renk stoklarında eşzamanlı fazla satışı önlemek ve Türk e-ticaret mevzuatı ile Aras Kargo toplu CSV formatına tam uyum sağlamak."
+      },
+      "solution": {
+        "en": "Built a bilingual (TR / EN) storefront with an integer-kuruş server pricing engine, HMAC-SHA256 verified 3D Secure callbacks, a dual-provider repository (Local Demo / Supabase) with atomic stock decrement, Zod-validated admin Excel/CSV import, and formula-safe Aras Kargo CSV export.",
+        "ar": "بناء متجر ثنائي اللغة (TR / EN) بمحرك تسعير خادمي بوحدة القرش، وتدفق دفع 3D Secure موثق بـ HMAC-SHA256، ومعمارية مستودع مزدوجة (Local Demo / Supabase) مع خصم مخزون ذري، واستيراد Excel وتصدير Aras Kargo CSV محمي.",
+        "tr": "Kuruş tabanlı sunucu fiyatlandırma motoru, HMAC-SHA256 doğrulamalı 3D Secure akışı, atomik stok düşümlü çift veri katmanı (Local Demo / Supabase), Zod doğrulamalı Excel içe aktarma ve formül enjeksiyonuna karşı korumalı Aras Kargo CSV ihracatı geliştirildi."
+      },
+      "metrics": {
+        "en": "Dual-provider repository pattern (Local Demo / Supabase) with atomic race-condition stock safety. · Zod validation, authenticated admin routes, 42 Vitest tests, and full Playwright E2E & adversarial QA. · Production SEO with dynamic sitemap.xml, robots.txt, and Product/Offer JSON-LD schema.",
+        "ar": "معمارية مستودع مزدوجة (Local Demo / Supabase) مع خصم مخزون ذري يمنع البيع الزائد. · تحقق كامل بـ Zod، حماية مسارات الإدارة، 42 اختبار Vitest، وفحص Playwright E2E وأمني شامل. · بنية SEO إنتاجية تشمل Sitemap ديناميكي، Robots.txt، وبيانات Product JSON-LD.",
+        "tr": "Çift veri katmanı mimarisi (Local Demo / Supabase) ve eşzamanlı stok düşüm güvenliği. · Zod doğrulama, korumalı admin oturumları, 42 Vitest birim testi ve Playwright uçtan uca güvenlik testi. · Dinamik sitemap.xml, robots.txt ve Product/Offer JSON-LD yapısal veri entegrasyonu."
+      },
+      "tags": [
+        "Next.js",
+        "TypeScript",
+        "Tailwind CSS",
+        "Supabase",
+        "Zod",
+        "Vitest",
+        "Playwright"
+      ],
+      "demoUrl": "https://atolye-adim-store.vercel.app",
+      "createdAt": "2026-12-01"
+    },
+    {
+      "id": "proj_flight",
+      "title": {
+        "en": "AeroFlow — Aviation Booking Platform",
+        "ar": "AeroFlow — منصة حجز طيران متكاملة",
+        "tr": "AeroFlow — Havacılık Rezervasyon Platformu"
+      },
+      "category": {
+        "en": "Full-Stack SaaS",
+        "ar": "منصة سحابية متكاملة",
+        "tr": "Full-Stack SaaS"
+      },
+      "role": {
+        "en": "Aviation Booking & Concurrency SaaS",
+        "ar": "منصة حجز طيران متكاملة وهندسة التزامن",
+        "tr": "Havacılık Rezervasyon ve Eşzamanlılık Mimarisi"
+      },
+      "summary": {
+        "en": "Full-stack aviation booking platform crafted with an Aviation Editorial (60/30/10) design system, Inter & JetBrains Mono typography, and a Demo-First / Production-Ready architecture that runs immediately for visitors and switches seamlessly to live cloud services.",
+        "ar": "منصة حجز طيران متكاملة بتصميم Aviation Editorial (60/30/10) وخطي Inter وJetBrains Mono، وتجربة متجاوبة بالكامل، مبنية بمعمارية Demo-First / Production-Ready تعمل فوراً للزوار وتتحول تلقائياً للإنتاج الحي عند ربط مفاتيح الخدمات.",
+        "tr": "Aviation Editorial (60/30/10) tasarım sistemi, Inter & JetBrains Mono tipografisi ve ziyaretçiler için anında çalışan Demo-First / Production-Ready mimarisiyle geliştirilmiş tam kapsamlı havacılık rezervasyon platformu."
+      },
+      "challenge": {
+        "en": "Preventing concurrent double-booking collisions across multi-aircraft seat maps, enforcing deterministic server-side pricing across cabin classes and baggage tiers, and protecting boarding passes against client-side tampering.",
+        "ar": "منع تضارب الحجز المزدوج المتزامن عبر خرائط مقاعد متعددة الطرازات، وضمان تسعير خادمي حتمي لدرجات السفر والأمتعة والضرائب، وحماية تذاكر الصعود من التزوير.",
+        "tr": "Çoklu uçak kabin haritalarında eşzamanlı çifte rezervasyon çakışmalarını önlemek, kabin sınıfı ve bagaj ücretlerinde deterministik sunucu fiyatlandırması sağlamak ve biniş kartlarını sahteciliğe karşı korumak."
+      },
+      "solution": {
+        "en": "Engineered a multi-aircraft seat map with Redis TTL seat locking, deterministic server pricing (Business 1.8× vs Economy) with dual Zod validation and atomic booking, HMAC-SHA256 signed confirmations/printable boarding passes, and an AI Route Advisor.",
+        "ar": "تطوير خريطة مقاعد تفاعلية متعددة الطرازات بقفل متزامن بمهلة زمنية (TTL Locking) ودعم تعدد المسافرين، وتسعير خادمي حتمي (Business 1.8×) مع تحقق Zod ثنائي، وتوقيع HMAC-SHA256 لصفحة التأكيد وتذكرة الصعود، ومساعد مسارات ذكي AI Route Advisor.",
+        "tr": "Redis TTL koltuk kilitleme ve çoklu yolcu destekli interaktif koltuk haritası, çift Zod doğrulamalı deterministik sunucu fiyatlandırması (Business 1.8×), HMAC-SHA256 imzalı biniş kartı ve AI Route Advisor geliştirildi."
+      },
+      "metrics": {
+        "en": "Aviation Editorial (60/30/10) UI with Inter, JetBrains Mono & >= 40px mobile touch targets. · Multi-aircraft interactive seat map with concurrent TTL locking & multi-passenger support. · Deterministic server pricing (Business 1.8×, baggage & taxes) with dual Zod validation & atomic lock. · HMAC-SHA256 signed confirmation & printable boarding pass + AI Route Advisor.",
+        "ar": "نظام تصميم Aviation Editorial (60/30/10) مع خطي Inter وJetBrains Mono وأهداف لمس >= 40px. · خريطة مقاعد تفاعلية متعددة الطرازات بقفل متزامن بمهلة زمنية (TTL Locking) وتعدد المسافرين. · تسعير خادمي حتمي (Business 1.8× والأمتعة والضرائب) مع تحقق Zod ثنائي ومنع الحجز المزدوج الذري. · تأمين صفحة التأكيد وتذكرة الصعود بتوقيع HMAC-SHA256 ومساعد بحث ذكي AI Route Advisor.",
+        "tr": "Inter & JetBrains Mono tipografisi ve >= 40px mobil dokunma hedefli Aviation Editorial (60/30/10) arayüz. · Eşzamanlı TTL kilitleme ve çoklu yolcu destekli çoklu uçak kabin koltuk haritası. · Çift Zod doğrulamalı deterministik sunucu fiyatlandırması (Business 1.8×, bagaj ve vergiler). · HMAC-SHA256 imzalı rezervasyon onayı, yazdırılabilir biniş kartı ve AI Route Advisor."
+      },
+      "tags": [
+        "Next.js",
+        "React 19",
+        "TypeScript",
+        "Tailwind CSS",
+        "Drizzle ORM",
+        "Neon PostgreSQL",
+        "Upstash Redis",
+        "Stripe",
+        "Zod"
+      ],
+      "demoUrl": "https://aeroflow-flight-booking.vercel.app",
+      "createdAt": "2026-01-15"
+    },
+    {
+      "id": "proj_men_kada",
+      "title": {
+        "en": "Men Kada? — Real-Time Tactical Trivia & Cultural Card Game",
+        "ar": "مين قدا؟ — منصة ألعاب تفاعلية وبطاقات تكتيكية لحظية",
+        "tr": "Men Kada? — Gerçek Zamanlı Taktiksel Kart ve Bilgi Oyunu"
+      },
+      "category": {
+        "en": "Real-Time Multiplayer",
+        "ar": "ألعاب جماعية لحظية",
+        "tr": "Gerçek Zamanlı Çok Oyunculu"
+      },
+      "role": {
+        "en": "Real-Time Multiplayer & Systems Engineering",
+        "ar": "هندسة الألعاب الجماعية والأنظمة اللحظية",
+        "tr": "Gerçek Zamanlı Çok Oyunculu Sistem Mimarisi"
+      },
+      "summary": {
+        "en": "Syrian cultural trivia & party card platform featuring real-time lobby state, tactical cards (shields, traps, freezes), Clerk auth, and Supabase PostgreSQL with real-time websocket synchronization.",
+        "ar": "منصة مسابقات وألعاب بطاقات ثقافية جماعية تدعم البث اللحظي، مع بطاقات قدرات تكتيكية (دروع، فخاخ، تجميد)، ومصادقة Clerk، ومزامنة بيانات عبر Supabase WebSockets.",
+        "tr": "Suriye kültürel bilgi ve taktiksel kart oyunu platformu; gerçek zamanlı lobi yönetimi, taktiksel kart yetenekleri (kalkan, tuzak, dondurma) ve Supabase WebSockets senkronizasyonu."
+      },
+      "challenge": {
+        "en": "Ensuring zero-latency client state synchronization across multiplayer lobbies while preventing game logic desyncs and securing room codes against unauthorized access.",
+        "ar": "ضمان مزامنة حالة اللعبة فورياً دون أي تأخير عبر غرف اللعب الجماعي، ومنع تباين النقاط، وتأمين رموز الغرف من الوصول غير المصرح.",
+        "tr": "Çok oyunculu lobilerde gecikmesiz istemci durumu senkronizasyonu sağlamak, oyun mantığı sapmalarını önlemek ve oda kodlarını güvene almak."
+      },
+      "solution": {
+        "en": "Implemented Supabase Realtime pub/sub channels, strict state-machine game lifecycle hooks, deterministic card resolution algorithms, and comprehensive automated test suites.",
+        "ar": "تطبيق قنوات بث Supabase Realtime مع دورة حياة مبنية على آلة الحالات (State Machine)، وخوارزميات حسم البطاقات الحتمية، وحزمة اختبارات شاملة.",
+        "tr": "Supabase Realtime pub/sub kanalları, durum makinesi tabanlı oyun yaşam döngüsü, deterministik kart çözümleme algoritmaları ve otomatik test paketi geliştirildi."
+      },
+      "metrics": {
+        "en": "Real-Time Multiplayer Lobby Synchronization · Tactical Ability Card Engine (Offensive / Defensive / Tactical) · Comprehensive Test Suite & Invariant Verification · Live Public Production Deployment on Vercel",
+        "ar": "مزامنة لحظية للغرف التنافسية عبر WebSockets · محرك بطاقات قدرات تكتيكية (هجومية، دفاعية، تكتيكية) · حزمة اختبارات برمجية شاملة للتحقق من سلامة اللعبة · منشور رسمياً ومتاح للاستخدام الحي عبر Vercel",
+        "tr": "WebSockets ile Gerçek Zamanlı Çok Oyunculu Lobi Yönetimi · Taktiksel Kart Motoru (Hücum, Savunma, Taktik) · Kapsamlı Otomatik Test Paketi ve Doğrulama · Vercel Üzerinde Canlı Yayında Aktif Sistem"
+      },
+      "tags": [
+        "React 19",
+        "Vite",
+        "Supabase Realtime",
+        "PostgreSQL",
+        "Clerk Auth",
+        "Tailwind CSS"
+      ],
+      "demoUrl": "https://men-kada.vercel.app",
+      "createdAt": "2026-02-10"
+    },
+    {
+      "id": "proj_eray",
+      "title": {
+        "en": "Eray İnşaat — Enterprise Commercial & Infrastructure Portal",
+        "ar": "إراي للإنشاءات — البوابة المؤسسية للمشاريع والمقاولات العامة",
+        "tr": "Eray İnşaat — Kurumsal Taahhüt ve Altyapı Projeleri Platformu"
+      },
+      "category": {
+        "en": "Enterprise Commercial",
+        "ar": "منصة مؤسسية ومقاولات",
+        "tr": "Kurumsal Taahhüt"
+      },
+      "role": {
+        "en": "Enterprise Architecture & High-Performance UI",
+        "ar": "هندسة معمارية رقمية وتصميم واجهات مؤسسية",
+        "tr": "Kurumsal Web Mimarisi ve Yüksek Performanslı Arayüz"
+      },
+      "summary": {
+        "en": "Modern high-trust visual identity and multi-page corporate web restructuring for a premier Turkish construction and public procurement contracting firm.",
+        "ar": "إعادة بناء معمارية وبصرية متكاملة للواجهة الرقمية لشركة مقاولات وإنشاءات تركية بارزة، تعتمد أسلوباً تحريرياً عالي التباين ووضوحاً تنظيمياً للمشاريع.",
+        "tr": "Türkiye’nin önde gelen müteahhitlik ve inşaat firması için geliştirilmiş; yüksek güvenilirlik, mimari ızgara düzeni ve kurumsal proje vitrini sunan modern web platformu."
+      },
+      "challenge": {
+        "en": "Overhauling an outdated legacy site into a high-trust digital authority portal with instantaneous load speeds, clear project filtering, and rigorous visual craft.",
+        "ar": "تحويل منصة قديمة وغير متجاوبة إلى بوابة مؤسسية موثوقة وفائقة السرعة مع تصنيف شفاف للمشاريع التنموية والتعليمية والرياضية.",
+        "tr": "Eski ve yavaş web altyapısını; anlık yükleme süreleri, net proje filtreleme ve güçlü mimari tipografi sunan kurumsal bir portala dönüştürmek."
+      },
+      "solution": {
+        "en": "Engineered lightweight semantic layout architecture, high-contrast typography rhythm, categorized sector showcases, and automated Vercel Edge caching.",
+        "ar": "بناء هيكلية برمجية خفيفة بدون أي مكتبات ثقيلة، مع تناغم طباعي عالي التباين، وعرض مخصص لقطاعات المشاريع، وتخزين مؤقت عبر Vercel Edge.",
+        "tr": "Hafif anlamsal kod yapısı, yüksek kontrastlı tipografi ritmi, sektörlere göre kategorize edilmiş proje galerisi ve Vercel Edge önbellekleme mimarisi kuruldu."
+      },
+      "metrics": {
+        "en": "Sub-1.2s First Contentful Paint with Zero Heavy Framework Overhead · Structured Public Procurement & Educational Contracting Showcase · Bespoke High-Contrast Swiss Architectural Typography System · Live Production Deployment on Vercel Edge Network",
+        "ar": "سرعة عرض محتوى أولية فائقة بأقل من 1.2s وبدون مكتبات معطلة · استعراض منظم لمشاريع المقاولات الحكومية والتعليمية والصحية · نظام طباعي سويسري عالي التباين مستوحى من الهندسة المعمارية · منشور مباشرة على شبكة Vercel Edge العالمية",
+        "tr": "Gereksiz Kütüphane Yükü Olmadan 1.2 sn Altı İlk Boyama Süresi · Kamu Taahhüt ve Eğitim Yapıları Proje Vitrini · Yüksek Kontrastlı İsviçre Tipografi Sistemi · Vercel Edge Ağı Üzerinde Canlı Yayında"
+      },
+      "tags": [
+        "HTML5 Semantic",
+        "CSS Grid Architecture",
+        "Vanilla JS",
+        "Vercel Edge",
+        "Responsive Design"
+      ],
+      "demoUrl": "https://eray-insaat-tokat-preview.vercel.app",
+      "createdAt": "2026-02-20"
+    },
+    {
+      "id": "proj_alhilal",
+      "title": {
+        "en": "AlHilal Reels Studio — Autonomous AI Video Generation Pipeline",
+        "ar": "استوديو الهلال — محرك الأتمتة وإنتاج الفيديو عبر الذكاء الاصطناعي",
+        "tr": "AlHilal Reels Studio — Otonom Yapay Zeka Video Üretim Boru Hattı"
+      },
+      "category": {
+        "en": "AI & Programmatic Video",
+        "ar": "ذكاء اصطناعي وبرمجة الفيديو",
+        "tr": "Yapay Zeka ve Programatik Video"
+      },
+      "role": {
+        "en": "AI Agent Workflows & Programmatic Video Engineering",
+        "ar": "هندسة وكلاء الذكاء الاصطناعي وتوليد الوسائط برمجياً",
+        "tr": "Yapay Zeka Ajanı ve Programatik Video Mühendisliği"
+      },
+      "summary": {
+        "en": "End-to-end programmatic video creation pipeline combining ElevenLabs speech synthesis, OpenAI Whisper word-level alignment, Motion Canvas animations, and Remotion 4 multi-threaded rendering.",
+        "ar": "بيئة هندسية مؤتمتة لتحويل النصوص إلى فيديوهات عمودية (Reels) متكاملة؛ تدمج توليد الصوت مع ElevenLabs، ومحاذاة التوقيت الدقيق عبر Whisper، والرسوم الحركية بـ Motion Canvas و Remotion.",
+        "tr": "Metinleri otomatik olarak videoya dönüştüren üretim boru hattı; ElevenLabs seslendirme, Whisper kelime hizalama, Motion Canvas ve Remotion 4 çok iş parçacıklı render motoru."
+      },
+      "challenge": {
+        "en": "Synchronizing dynamic spoken Arabic phonemes with on-screen kinetic typography at exact millisecond precision without human post-editing.",
+        "ar": "مزامنة توقيت نطق الحروف والكلمات العربية مع الرسوم الحركية للخطوط بدقة المللي ثانية دون أي تعديل يدوي في برامج المونتاج.",
+        "tr": "Arapça seslendirmeyi, video kurgu yazılımlarına ihtiyaç duymadan milisaniye hassasiyetinde kinetik tipografi ile senkronize etmek."
+      },
+      "solution": {
+        "en": "Built Python timestamp extraction agents feeding structured JSON manifests into React Remotion sequences, with 60 FPS headless rendering and automated loudness compliance.",
+        "ar": "بناء وكلاء Python لاستخراج التوقيت الزمني وتحويله إلى كائنات JSON تغذي مشاهد Remotion في React مع رندرة سريعة بمعدل 60 إطاراً/ثانية.",
+        "tr": "Zaman damgalarını çıkaran Python ajanları, React Remotion dizilerine veri aktarımı ve 60 FPS başsız video derleme iş akışı geliştirildi."
+      },
+      "metrics": {
+        "en": "Automated Script-to-Video Workflow in Sub-90s Total Execution Time · Whisper AI Word-Level Timestamp Alignment (±10ms Accuracy) · Motion Canvas & Remotion React Kinetic Animation Pipeline · Studio Broadcast Loudness Normalization & Multi-Threaded Export",
+        "ar": "توليد فيديو متكامل ومتحرك من النص في أقل من 90 ثانية مؤتمتة · محاذاة الكلمات بدقة ±10ms عبر نموذج Whisper للذكاء الاصطناعي · دمج الرسوميات الحركية لـ Motion Canvas داخل بيئة Remotion · معايرة صوتية قياسية للبث مع تصدير عالي الدقة 60 FPS",
+        "tr": "90 Saniyenin Altında Tam Otomatik Metinden Video Üretimi · Whisper AI ile Kelime Düzeyinde Hassas Zaman Senkronizasyonu · Motion Canvas ve Remotion ile Kinetik Tipografi Mimarisi · Stüdyo Yayın Standardında Ses Normalizasyonu ve Hızlı Render"
+      },
+      "tags": [
+        "Remotion 4.0",
+        "Motion Canvas",
+        "OpenAI Whisper",
+        "ElevenLabs API",
+        "Python",
+        "FFmpeg",
+        "TypeScript"
+      ],
+      "demoUrl": "",
+      "createdAt": "2026-03-01"
+    },
+    {
+      "id": "proj_mizan",
+      "title": {
+        "en": "Mizan Legal Partners — High-Craft Corporate & Document Engine",
+        "ar": "ميزان للمحاماة والاستشارات — منصة المحاماة والمستندات التفاعلية",
+        "tr": "Mizan Legal Partners — Kurumsal Hukuk ve Etkileşimli Belge Platformu"
+      },
+      "category": {
+        "en": "Editorial Corporate Platform",
+        "ar": "منصة قانونية تحريرية",
+        "tr": "Editoryal Kurumsal Platform"
+      },
+      "role": {
+        "en": "Bilingual Editorial Design & Advanced Motion",
+        "ar": "تصميم تحريري ثنائي اللغة وهندسة الحركة التفاعلية",
+        "tr": "İki Dilli Editoryal Tasarım ve İleri Düzey Hareket Mimarisi"
+      },
+      "summary": {
+        "en": "Corporate legal intelligence platform featuring bilingual typographic systems, GSAP scroll choreography, Lenis smooth scrolling, interactive document inspection, and legal fee estimators.",
+        "ar": "منصة مؤسسية للاستشارات القانونية والتحكيم الدولي تتميز بنظام طباعي ثنائي اللغة دقيق، وتحريك تفاعلي عبر GSAP و Lenis، مع حاسبة أتعاب تفاعلية ومستعرض ملفات رقمي.",
+        "tr": "Uluslararası hukuk ve danışmanlık firması için geliştirilmiş; iki dilli tipografi, GSAP kaydırma koreografisi, Lenis akıcı hareket ve etkileşimli belge inceleme sistemi."
+      },
+      "challenge": {
+        "en": "Balancing rigorous institutional credibility and heavy legal reading material with engaging interactive discovery without visual clutter.",
+        "ar": "تحقيق التوازن بين الوقار المؤسسي والقراءة القانونية المطولة وبين التفاعل الرقمي السلس والحديث دون إرباك للمستخدم.",
+        "tr": "Kurumsal ciddiyeti ve yoğun hukuki metinleri, kullanıcının dikkatini dağıtmadan modern ve akıcı bir etkileşimle sunmak."
+      },
+      "solution": {
+        "en": "Crafted editorial dual-theme design tokens, Lenis smooth scrolling integration, bespoke SVG legal scales animations, and tested interactive document calculators.",
+        "ar": "هندسة رموز تصميمية تحريرية للوضعين الفاتح والداكن، ودمج Lenis للتحكم بسلاسة التمرير، ورسوميات SVG تفاعلية لميزان العدالة وحاسبات قانونية.",
+        "tr": "Editoryal açık/koyu tema tokenları, Lenis kaydırma entegrasyonu, özel SVG hukuk simgeleri ve test edilmiş dava hesaplama araçları geliştirildi."
+      },
+      "metrics": {
+        "en": "Tactile Dual-Theme Swiss Editorial Palette & Bespoke Wordmarks · Fluid Scroll Choreography Powered by GSAP & Lenis Smooth Scroll · Interactive Legal Fee Calculator & Document Inspection State · Bilingual Arabic (RTL) & English/Turkish (LTR) Spatial Precision",
+        "ar": "لوحة ألوان سويسرية تحريرية مع شعارات وهوية بصرية موجهة · تحريك انسيابي وتفاعلي مع التمرير عبر GSAP ومكتبة Lenis · حاسبة تقديرية تفاعلية لتكاليف القضايا والاستشارات القانونية · دقة مكانية تامة تدعم العربية (RTL) والإنكليزية والتركية (LTR)",
+        "tr": "İsviçre Editoryal Renk Paleti ve Özel Kurumsal Tipografi · GSAP ve Lenis ile Güçlendirilmiş Akıcı Kaydırma Deneyimi · Etkileşimli Danışmanlık Ücret Hesaplayıcı ve Belge Modalları · Arapça (RTL) ve Türkçe/İngilizce (LTR) Kusursuz Çift Yönlü Düzen"
+      },
+      "tags": [
+        "React 19",
+        "Vite 6",
+        "GSAP 3.15",
+        "Lenis Scroll",
+        "Tailwind CSS v4",
+        "TypeScript"
+      ],
+      "demoUrl": "",
+      "createdAt": "2026-03-10"
+    },
+    {
+      "id": "proj_restodent",
+      "title": {
+        "en": "Restodent Clinic — Oral Healthcare & Patient Booking Suite",
+        "ar": "عيادات ريستودنت — المركز الطبي لطب وجراحة الأسنان والحجوزات",
+        "tr": "Restodent Ağız ve Diş Sağlığı — Klinik Hizmet ve Randevu Portalı"
+      },
+      "category": {
+        "en": "Healthcare Platform",
+        "ar": "منصة رعاية صحية",
+        "tr": "Sağlık Platformu"
+      },
+      "role": {
+        "en": "Healthcare UI & Conversion-Driven Engineering",
+        "ar": "هندسة واجهات الرعاية الصحية وتجربة الحجز الطبي",
+        "tr": "Sağlık Sektörü Arayüzü ve Dönüşüm Odaklı Web Mimarisi"
+      },
+      "summary": {
+        "en": "Digital healthcare platform for a modern dental polyclinic with an interactive treatments catalog, dentist team credentials, treatment journey guides, and direct appointment inquiry routing.",
+        "ar": "منصة طبية رقمية لمركز جراحة وطب الأسنان في توكات؛ تتضمن دليلاً شاملاً للعلاجات والزراعة، وملفات الأطباء، وتوجيهاً مباشراً لطلبات المواعيد والاستشارات.",
+        "tr": "Modern ağız ve diş sağlığı polikliniği için geliştirilmiş; interaktif tedavi rehberi, hekim kadrosu biyografileri ve doğrudan randevu talep sistemi sunan dijital sağlık platformu."
+      },
+      "challenge": {
+        "en": "Structuring extensive clinical procedures and dental implant information into an approachable, reassuring patient UX that drives appointment inquiries.",
+        "ar": "تنظيم المصطلحات والإجراءات الطبية المعقدة وعلاجات الزراعة والتقويم ضمن تجربة مستخدم مطمئنة وبسيطة ترفع معدل حجز المواعيد.",
+        "tr": "Kapsamlı diş tedavileri ve cerrahi operasyon bilgilerini, hastaya güven veren ve randevu dönüşümünü artıran yalın bir deneyimle sunmak."
+      },
+      "solution": {
+        "en": "Engineered clinical visual hierarchy, clean card categorization, direct WhatsApp/phone urgency links, and high-resolution responsive photography assets.",
+        "ar": "تطوير هيكلية بصرية طبية واضحة، مع تقسيم دقيق للخدمات، وروابط حجز عاجلة ومباشرة، ومعالجة صور عالية الدقة بدون إبطاء التصفح.",
+        "tr": "Klinik görsel hiyerarşi, anlaşılır hizmet kartları, doğrudan WhatsApp/telefon randevu bağlantıları ve yüksek çözünürlüklü duyarlı görsel mimari kuruldu."
+      },
+      "metrics": {
+        "en": "Comprehensive 10+ Treatment Catalog (Implants, Orthodontics, Surgery) · Direct Patient Emergency Routing via Pre-Filled Mobile Action Triggers · Medical Device Brand Transparency & Doctor Qualifications Hub · Live Public Production Deployment on Vercel",
+        "ar": "دليل علاجي تفصيلي لأكثر من 10 تخصصات (زراعة، تقويم، جراحة، تجميل) · مسار حجز طوارئ واستفسارات سريعة بنقرة واحدة عبر الهاتف والواتساب · عرض شفاف للأجهزة الطبية والماركات العالمية وفريق الأطباء · منشور رسمياً ومتاح على شبكة Vercel العالمية",
+        "tr": "10+ Tedavi Alanını Kapsayan İnteraktif Klinik Kataloğu · Tek Tıkla Doğrudan WhatsApp ve Telefonla Acil Randevu Yönlendirmesi · Kullanılan Global Tıbbi Markalar ve Hekim Bilgi Alanları · Vercel Üzerinde Canlı Yayında Aktif Sağlık Portalı"
+      },
+      "tags": [
+        "Modern HTML5",
+        "CSS3 Modules",
+        "Vanilla JS",
+        "Vercel Deployment",
+        "Responsive Design"
+      ],
+      "demoUrl": "https://restodent-tokat-preview.vercel.app",
+      "createdAt": "2026-03-15"
+    },
+    {
+      "id": "proj_restaurant",
+      "title": {
+        "en": "Niğde Yörük Sofrası — Traditional Culinary & Reservation Engine",
+        "ar": "مائدة يورك — منصة المطاعم والضيافة وحجز الموائد التفاعلية",
+        "tr": "Niğde Yörük Sofrası — Geleneksel Gastronomi ve Rezervasyon Portalı"
+      },
+      "category": {
+        "en": "Hospitality & Dining",
+        "ar": "منصة مطاعم وضيافة",
+        "tr": "Gastronomi ve Rezervasyon"
+      },
+      "role": {
+        "en": "Hospitality Web Platform & Interactive Feast Builder",
+        "ar": "هندسة منصات الضيافة ومحرك تنظيم موائد الإفطار",
+        "tr": "Gastronomi Web Platformu ve İnteraktif Sofra Modülü"
+      },
+      "summary": {
+        "en": "Gastronomy web platform for authentic Turkish cuisine featuring an interactive Feast Builder modal, categorized local menus, customer review showcases, and table reservation flows.",
+        "ar": "منصة ويب متكاملة لمطعم مأكولات تقليدية وشعبية؛ تتميز بمحرك تفاعلي لبناء وتخصيص وجبات الموائد العائلية، وتصفح قائمة الطعام بالصور، وحجز الطاولات.",
+        "tr": "Geleneksel Türk lezzetleri için geliştirilmiş; interaktif Sofra Oluşturucu (Feast Builder) modülü, kategorize edilmiş menü ve masa rezervasyon sistemi sunan gastronomi platformu."
+      },
+      "challenge": {
+        "en": "Enabling guests to visually customize multi-person traditional breakfast and grill platters in real-time with instant price and guest estimations.",
+        "ar": "تمكين الزبائن من تشكيل وجبات الفطور والمشاوي العائلية تفاعلياً واختيار الأطباق مع حساب فوري للتكاليف وعدد الأشخاص.",
+        "tr": "Misafirlerin serpme kahvaltı ve ızgara sofralarını interaktif olarak kendi damak zevklerine göre oluşturabilmelerini ve anlık hesaplamayı sağlamak."
+      },
+      "solution": {
+        "en": "Developed a client-side Feast Builder cart state manager with LocalStorage persistence, modal detail views, and WhatsApp-integrated reservation confirmation.",
+        "ar": "برمجة محرك اختيار أطباق تفاعلي يحفظ التفضيلات محلياً، مع نوافذ منبثقة لتفاصيل المكونات، وتأكيد الحجز التلقائي عبر واتساب.",
+        "tr": "LocalStorage kalıcılığına sahip istemci tarafı sepet yöneticisi, detaylı yemek modalları ve WhatsApp destekli masa rezervasyon onay akışı geliştirildi."
+      },
+      "metrics": {
+        "en": "Custom Interactive Feast Builder with Real-Time Platter Aggregation · Rich Visual Menu Showcase with Dietary & Ingredient Modals · Seamless Table Reservation Dispatch with Local Storage Persistence · High-Performance Lightweight Bundle Built with React & Vite",
+        "ar": "محرك بناء الموائد التفاعلي المبتكر مع تجميع فوري للأطباق والتكلفة · استعراض بصري شهي لقائمة الطعام مع تفاصيل المكونات والنصائح الغذائية · نظام حجز طاولات سلس يحفظ بيانات الزائر محلياً لتكرار الطلب · حزمة برمجية خفيفة وسريعة التحميل مبنية بـ React و Vite",
+        "tr": "Anlık Tabak ve Fiyat Hesaplayan İnteraktif Sofra Oluşturucu · Malzeme Detaylarını Gösteren Zengin Görsel Menü Vitrini · LocalStorage Destekli Hızlı Masa Rezervasyon Akışı · React ve Vite ile Optimize Edilmiş Yüksek Hızlı Web Deneyimi"
+      },
+      "tags": [
+        "React 18",
+        "Vite 6",
+        "Tailwind CSS",
+        "Lucide React",
+        "TypeScript"
+      ],
+      "demoUrl": "",
+      "createdAt": "2026-03-20"
+    }
+  ],
+  "services": [
+    {
+      "id": "saas-web-platforms",
+      "title": {
+        "en": "Full-Stack SaaS Application Development",
+        "ar": "تطوير تطبيقات الويب المتكاملة (SaaS)",
+        "tr": "Kapsamlı SaaS Web Uygulamaları"
+      },
+      "desc": {
+        "en": "Complete end-to-end execution from architecture design to cloud launch with scalable multi-tenant infrastructure.",
+        "ar": "بناء منصات ويب متكاملة من الصفر وحتى إطلاق الإنتاج بتجربة مستخدم فائقة وبنى تحتية تتحمل النمو السريع.",
+        "tr": "Fikirden canlıya kadar çok kiracılı mimariye sahip modern ve hızlı web platformları."
+      }
+    },
+    {
+      "id": "api-backend-architecture",
+      "title": {
+        "en": "High-Throughput APIs & Microservices",
+        "ar": "هندسة واجهات البرمجة والخدمات المصغرة",
+        "tr": "Yüksek Performanslı API ve Mikroservisler"
+      },
+      "desc": {
+        "en": "Architecting resilient RESTful & GraphQL APIs with rate limiting, token caching, and low latency.",
+        "ar": "تصميم وبناء RESTful و GraphQL APIs آمنة وقابلة للتوسع تضمن تبادل البيانات بسرعة قياسية وتوافر دائم.",
+        "tr": "Yüksek işlem hacmine sahip, güvenli ve düşük gecikmeli RESTful ve GraphQL API çözümleri."
+      }
+    },
+    {
+      "id": "database-optimization",
+      "title": {
+        "en": "Database Design & Query Optimization",
+        "ar": "تصميم وتسريع قواعد البيانات",
+        "tr": "Veritabanı Tasarımı ve Optimizasyonu"
+      },
+      "desc": {
+        "en": "Designing normalized relational schemas and Redis caching strategies, reducing query latency by over 50%.",
+        "ar": "بناء وتطبيع قواعد البيانات العلائقية وغير العلائقية (PostgreSQL / Redis) مع تقليل زمن الاستعلام بنسبة تزيد عن 50%.",
+        "tr": "İlişkisel şemaların ve Redis önbellek mimarisinin sorgu hızlarını %50'den fazla artıracak şekilde tasarlanması."
+      }
+    },
+    {
+      "id": "performance-security-audit",
+      "title": {
+        "en": "Performance Audits & Security Hardening",
+        "ar": "تدقيق الأداء والأمان وهندسة الكود",
+        "tr": "Performans Denetimi ve Güvenlik Güçlendirme"
+      },
+      "desc": {
+        "en": "Auditing production codebases, eliminating bottlenecks, and implementing industry-grade security protocols.",
+        "ar": "فحص الأنظمة القائمة، إزالة الاختناقات، وإعادة هيكلة الكود القديم لرفع كفاءة الخوادم وتأمينها ضد الثغرات.",
+        "tr": "Mevcut sistemlerin kod denetimi, darboğazların giderilmesi ve güvenlik protokollerinin uygulanması."
+      }
+    }
+  ],
+  "skillsToolbox": {
+    "categories": [
+      {
+        "id": "frontend",
+        "title": {
+          "en": "Frontend Engineering",
+          "ar": "هندسة الواجهات الأمامية (Frontend)",
+          "tr": "Ön Yüz Geliştirme (Frontend)"
+        },
+        "note": {
+          "en": "Responsive component systems, accessible DOM patterns, and native RTL/LTR layout parity.",
+          "ar": "بناء واجهات تفاعلية متجاوبة بالكامل، إدارة الحالة المعقدة، ودعم أصيل للاتجاهين (RTL/LTR).",
+          "tr": "Duyarlı bileşen mimarisi, erişilebilir DOM kalıpları ve eksiksiz RTL/LTR yerleşim uyumu."
+        },
+        "skills": [
+          "React 19",
+          "Next.js 15",
+          "TypeScript",
+          "Tailwind CSS v4",
+          "Vite",
+          "Shadcn UI",
+          "Framer Motion",
+          "RTL / LTR Bi-directional UI"
+        ]
+      },
+      {
+        "id": "backend",
+        "title": {
+          "en": "Backend & Web APIs",
+          "ar": "الأنظمة الخلفية وواجهات البرمجة (Backend & APIs)",
+          "tr": "Arka Uç ve Web API'leri (Backend)"
+        },
+        "note": {
+          "en": "Modular server APIs, role-based authentication, booking locks, and payment checkout flows.",
+          "ar": "تصميم واجهات برمجية معيارية، التوثيق والصلاحيات، والتكامل الآمن مع بوابات الدفع.",
+          "tr": "Modüler sunucu API'leri, rol bazlı kimlik doğrulama, rezervasyon kilitleri ve ödeme akışları."
+        },
+        "skills": [
+          "Node.js",
+          "NestJS",
+          "Express",
+          "RESTful & GraphQL APIs",
+          "Stripe API",
+          "Clerk Auth / NextAuth",
+          "BullMQ",
+          "Zod Validation"
+        ]
+      },
+      {
+        "id": "database",
+        "title": {
+          "en": "Databases & Caching",
+          "ar": "قواعد البيانات والتخزين السحابي (Data & Cloud)",
+          "tr": "Veritabanı ve Önbellek (Cloud & DB)"
+        },
+        "note": {
+          "en": "Normalized relational schemas, query optimization, and in-memory session caching.",
+          "ar": "نمذجة الجداول العلائقية بدقة، تحسين سرعة الاستعلامات، وإدارة الذاكرة المؤقتة.",
+          "tr": "Normalize edilmiş ilişkisel şemalar, sorgu optimizasyonu ve oturum önbellekleme."
+        },
+        "skills": [
+          "PostgreSQL (Neon)",
+          "Prisma ORM",
+          "Drizzle ORM",
+          "Redis (Upstash)",
+          "Supabase",
+          "Atomic Concurrency Locks"
+        ]
+      },
+      {
+        "id": "devops",
+        "title": {
+          "en": "DevOps, Testing & Tooling",
+          "ar": "بيئات النشر وجودة الكود (DevOps & Architecture)",
+          "tr": "DevOps, Test ve Kalite"
+        },
+        "note": {
+          "en": "Containerized environments, automated verification, and clean modular architecture.",
+          "ar": "تغليف البيئات بالحاويات، الفحص الآلي للتوافق، والالتزام ببنية كود نظيفة.",
+          "tr": "Konteyner ortamları, otomatik doğrulama ve temiz modüler mimari standartları."
+        },
+        "skills": [
+          "Docker",
+          "Turborepo / Monorepo",
+          "CI/CD Pipelines",
+          "Vercel / Edge Deployment",
+          "Git & Conventional Commits",
+          "Web Security"
+        ]
+      }
+    ]
+  },
+  "workflowProcess": [
+    {
+      "step": "01",
+      "title": {
+        "en": "Discovery & Requirements",
+        "ar": "الاستكشاف وتحليل المتطلبات",
+        "tr": "Keşif ve Gereksinim Analizi"
+      },
+      "desc": {
+        "en": "Deep analysis of functional and non-functional requirements, identifying edge cases, and scoping the core technical stack.",
+        "ar": "فهم عميق لأهداف المشروع، وتحليل حالات الاستخدام (Edge Cases)، وتحديد المتطلبات الوظيفية وغير الوظيفية.",
+        "tr": "Proje hedeflerinin analizi, kritik senaryoların belirlenmesi ve teknik kapsamın netleştirilmesi."
+      }
+    },
+    {
+      "step": "02",
+      "title": {
+        "en": "Architecture & Data Modeling",
+        "ar": "تصميم المعمارية ونمذجة البيانات",
+        "tr": "Mimari Tasarım ve Veri Modelleme"
+      },
+      "desc": {
+        "en": "Formulating schema design (ERD), API specifications, distributed cache topologies, and security boundaries.",
+        "ar": "رسم هيكل النظام، وتحديد بنية الجداول وقواعد البيانات (ERD)، وتخطيط مسارات الـ APIs وسياسات الأمان.",
+        "tr": "Veritabanı şemalarının (ERD), API spesifikasyonlarının ve güvenlik katmanlarının planlanması."
+      }
+    },
+    {
+      "step": "03",
+      "title": {
+        "en": "Full-Stack Development",
+        "ar": "التطوير والبرمجة التفاعلية",
+        "tr": "Full-Stack Geliştirme"
+      },
+      "desc": {
+        "en": "Writing modular, test-driven frontend and backend code with comprehensive documentation and real-time state sync.",
+        "ar": "كتابة كود معياري عالي الجودة للواجهات الأمامية والخلفية مع التوثيق البرمجي ومزامنة الحالات اللحظية.",
+        "tr": "Modüler ve test odaklı ön yüz ve arka uç kodlarının yüksek kalite standartlarıyla yazılması."
+      }
+    },
+    {
+      "step": "04",
+      "title": {
+        "en": "Testing, CI/CD & Launch",
+        "ar": "الاختبار، CI/CD، والنشر السحابي",
+        "tr": "Test, CI/CD ve Bulut Yayını"
+      },
+      "desc": {
+        "en": "Containerized deployments via Docker, stress testing, continuous integration, and real-time telemetry monitoring.",
+        "ar": "فحوصات الجودة والضغط، وأتمتة النشر عبر الحاويات (Docker)، ومراقبة مؤشرات الأداء الحية (Telemetry).",
+        "tr": "Docker ile konteyner dağıtımı, yük testleri, sürekli entegrasyon ve gerçek zamanlı sistem izleme."
+      }
+    }
+  ]
+}

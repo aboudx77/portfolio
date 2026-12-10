@@ -1,0 +1,11 @@
+assets-backup/
+node_modules/
+dist/
+.git/
+*.py
+alhilal_card.html
+audit_report.json
+*-preview/
+contact-study/
+*.log
+.env*

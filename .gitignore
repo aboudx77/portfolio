@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.vercel/
+*.py
+alhilal_card.html
+audit_report.json
+*-preview/
+contact-study/
+*.log
+.env*
+
+.vercel
+.env*
