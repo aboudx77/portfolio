@@ -9,7 +9,7 @@ gsap.registerPlugin(useGSAP, ScrollTrigger);
 const WHATSAPP_NUMBER = '905343584197';
 const WHATSAPP_DISPLAY = '+90 534 358 4197';
 const FACEBOOK_URL = 'https://www.facebook.com/profile.php?id=100008342023593';
-const INSTAGRAM_URL = 'https://www.instagram.com/aboudx77/';
+const INSTAGRAM_URL = 'https://www.instagram.com/aboudx.dev';
 const CV_PDF_URL = '/Abdullah_Alahmad_CV.pdf';
 
 function formatTokatTime(): string {

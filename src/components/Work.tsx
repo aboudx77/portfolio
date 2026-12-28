@@ -297,59 +297,61 @@ export function Work({ onModalOpenChange }: WorkProps) {
         } ${isDimmed ? 'lg:opacity-35' : 'opacity-100'}`}
       >
         {/* Desktop Row (>= 1024px): Full-Width Stationary Architectural List Item */}
-        <button
-          type="button"
-          tabIndex={interactiveTabIndex}
-          onMouseEnter={() => handleRowActivate(idx)}
-          onFocus={() => handleRowActivate(idx)}
-          onClick={(e) => handleOpenProject(project, e.currentTarget)}
-          className="hidden lg:grid w-full cursor-pointer grid-cols-12 items-baseline gap-4 py-9 text-start focus-visible:outline-2 focus-visible:outline-offset-[-2px]"
-        >
-          <span
-            className={`col-span-1 text-xs font-medium tracking-[0.12em] tabular-nums transition-colors duration-200 ${
-              isActive ? 'text-accent' : 'text-ink-muted'
-            }`}
+        <h3 className="hidden lg:block">
+          <button
+            type="button"
+            tabIndex={interactiveTabIndex}
+            onMouseEnter={() => handleRowActivate(idx)}
+            onFocus={() => handleRowActivate(idx)}
+            onClick={(e) => handleOpenProject(project, e.currentTarget)}
+            className="grid w-full cursor-pointer grid-cols-12 items-baseline gap-4 py-9 text-start focus-visible:outline-2 focus-visible:outline-offset-[-2px]"
           >
-            {project.indexLabel}
-          </span>
-
-          <span
-            style={{
-              transform: isActive
-                ? dir === 'rtl'
-                  ? 'translateX(-6px)'
-                  : 'translateX(6px)'
-                : 'translateX(0px)',
-            }}
-            className={`col-span-6 font-display text-[clamp(1.35rem,2.1vw,1.95rem)] font-medium tracking-[-0.02em] text-ink transition-transform duration-300 ease-out ${
-              lang === 'ar' ? 'leading-[1.35]' : 'leading-[1.15]'
-            }`}
-          >
-            {project.title[lang]}
-          </span>
-
-          <span className="col-span-4 text-sm text-ink-muted tabular-nums">
-            {project.role[lang]} · {project.year}
-          </span>
-
-          <span className="col-span-1 flex justify-end">
-            <svg
-              aria-hidden="true"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="1.85"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-              className={`size-5 shrink-0 transition-colors duration-200 ${
+            <span
+              className={`col-span-1 text-xs font-medium tracking-[0.12em] tabular-nums transition-colors duration-200 ${
                 isActive ? 'text-accent' : 'text-ink-muted'
-              } ${dir === 'rtl' ? 'scale-x-[-1]' : ''}`}
+              }`}
             >
-              <path d="M7 17L17 7" />
-              <path d="M7 7h10v10" />
-            </svg>
-          </span>
-        </button>
+              {project.indexLabel}
+            </span>
+
+            <span
+              style={{
+                transform: isActive
+                  ? dir === 'rtl'
+                    ? 'translateX(-6px)'
+                    : 'translateX(6px)'
+                  : 'translateX(0px)',
+              }}
+              className={`col-span-6 font-display text-[clamp(1.35rem,2.1vw,1.95rem)] font-medium tracking-[-0.02em] text-ink transition-transform duration-300 ease-out ${
+                lang === 'ar' ? 'leading-[1.35]' : 'leading-[1.15]'
+              }`}
+            >
+              {project.title[lang]}
+            </span>
+
+            <span className="col-span-4 text-sm text-ink-muted tabular-nums">
+              {project.role[lang]} · {project.year}
+            </span>
+
+            <span className="col-span-1 flex justify-end">
+              <svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="1.85"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                className={`size-5 shrink-0 transition-colors duration-200 ${
+                  isActive ? 'text-accent' : 'text-ink-muted'
+                } ${dir === 'rtl' ? 'scale-x-[-1]' : ''}`}
+              >
+                <path d="M7 17L17 7" />
+                <path d="M7 7h10v10" />
+              </svg>
+            </span>
+          </button>
+        </h3>
 
         {/* Desktop 1.5px Accent Bottom Border Sweep */}
         <span
@@ -361,47 +363,49 @@ export function Work({ onModalOpenChange }: WorkProps) {
         />
 
         {/* Tablet & Mobile Row (< 1024px): Clean Full-Width Swiss Typographic List Row (Zero Inline Images) */}
-        <button
-          type="button"
-          tabIndex={interactiveTabIndex}
-          onClick={(e) => handleOpenProject(project, e.currentTarget)}
-          className="group flex lg:hidden min-h-[48px] w-full cursor-pointer flex-col gap-2 py-6 text-start transition-colors duration-150 focus-visible:outline-2 focus-visible:outline-offset-[-2px]"
-        >
-          <div className="flex w-full items-center justify-between gap-3">
-            <div className="flex min-w-0 items-baseline gap-2.5">
-              <span className="font-mono text-xs font-medium tracking-[0.12em] text-ink-muted tabular-nums transition-colors duration-150 group-active:text-accent">
-                {project.indexLabel}
+        <h3 className="lg:hidden">
+          <button
+            type="button"
+            tabIndex={interactiveTabIndex}
+            onClick={(e) => handleOpenProject(project, e.currentTarget)}
+            className="group flex min-h-[48px] w-full cursor-pointer flex-col gap-2 py-6 text-start transition-colors duration-150 focus-visible:outline-2 focus-visible:outline-offset-[-2px]"
+          >
+            <span className="flex w-full items-center justify-between gap-3">
+              <span className="flex min-w-0 items-baseline gap-2.5">
+                <span className="font-mono text-xs font-medium tracking-[0.12em] text-ink-muted tabular-nums transition-colors duration-150 group-active:text-accent">
+                  {project.indexLabel}
+                </span>
+                <span className="truncate text-xs text-ink-muted tabular-nums">
+                  {project.role[lang]} · {project.year}
+                </span>
               </span>
-              <span className="truncate text-xs text-ink-muted tabular-nums">
-                {project.role[lang]} · {project.year}
-              </span>
-            </div>
 
-            <svg
-              aria-hidden="true"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="1.85"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-              className={`size-4 shrink-0 text-ink-muted transition-colors duration-150 group-active:text-accent ${
-                dir === 'rtl' ? 'scale-x-[-1]' : ''
+              <svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="1.85"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                className={`size-4 shrink-0 text-ink-muted transition-colors duration-150 group-active:text-accent ${
+                  dir === 'rtl' ? 'scale-x-[-1]' : ''
+                }`}
+              >
+                <path d="M7 17L17 7" />
+                <path d="M7 7h10v10" />
+              </svg>
+            </span>
+
+            <span
+              className={`block font-display text-[1.35rem] sm:text-2xl font-medium tracking-[-0.02em] text-ink ${
+                lang === 'ar' ? 'leading-[1.35]' : 'leading-[1.18]'
               }`}
             >
-              <path d="M7 17L17 7" />
-              <path d="M7 7h10v10" />
-            </svg>
-          </div>
-
-          <h3
-            className={`font-display text-[1.35rem] sm:text-2xl font-medium tracking-[-0.02em] text-ink ${
-              lang === 'ar' ? 'leading-[1.35]' : 'leading-[1.18]'
-            }`}
-          >
-            {project.title[lang]}
-          </h3>
-        </button>
+              {project.title[lang]}
+            </span>
+          </button>
+        </h3>
       </div>
     );
   };
@@ -493,7 +497,7 @@ export function Work({ onModalOpenChange }: WorkProps) {
         <div className="relative aspect-[16/10] w-full overflow-hidden bg-surface">
           <img
             src={panelState.base.imageSrc}
-            alt=""
+            alt={panelState.base.imageAlt[lang]}
             width={1280}
             height={800}
             className="absolute inset-0 h-full w-full object-cover"
@@ -502,7 +506,7 @@ export function Work({ onModalOpenChange }: WorkProps) {
             <img
               ref={revealImgRef}
               src={panelState.current.imageSrc}
-              alt=""
+              alt={panelState.current.imageAlt[lang]}
               width={1280}
               height={800}
               className="h-full w-full object-cover will-change-transform"

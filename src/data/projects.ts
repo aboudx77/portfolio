@@ -49,6 +49,11 @@ export const WORK_PROJECTS: WorkProject[] = [
     },
     tags: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Supabase', 'Stripe', 'Zod', 'Zustand', 'Vitest', 'Playwright'],
     imageSrc: '/projects/campo-liga.png',
+    imageAlt: {
+      en: 'CAMPO LIGA storefront hero showing LaLiga football jerseys with Arabic RTL navigation',
+      ar: 'واجهة متجر CAMPO LIGA الرئيسية لقمصان الدوري الإسباني مع قائمة تنقل عربية',
+      tr: 'CAMPO LIGA mağazasının Arapça RTL menülü LaLiga formaları vitrini',
+    },
     liveUrl: 'https://campo-liga.vercel.app/ar',
   },
   {
@@ -99,6 +104,11 @@ export const WORK_PROJECTS: WorkProject[] = [
     },
     tags: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Supabase', 'Zod', 'Vitest', 'Playwright'],
     imageSrc: '/projects/atolye-adim.webp',
+    imageAlt: {
+      en: 'ATÖLYE ADIM storefront hero featuring handcrafted brown leather shoes',
+      ar: 'واجهة متجر ATÖLYE ADIM الرئيسية لأحذية جلدية بنية فاخرة مصنوعة يدوياً',
+      tr: 'ATÖLYE ADIM mağazasının el yapımı kahverengi deri ayakkabı vitrini',
+    },
     liveUrl: 'https://atolye-adim-store.vercel.app',
   },
   {
@@ -162,6 +172,11 @@ export const WORK_PROJECTS: WorkProject[] = [
       'Zod',
     ],
     imageSrc: '/projects/aeroflow.webp',
+    imageAlt: {
+      en: 'AeroFlow flight booking homepage with an airliner in flight above a direct flight search form',
+      ar: 'واجهة منصة AeroFlow لحجز الطيران مع طائرة محلقة ونموذج البحث المباشر عن الرحلات',
+      tr: 'AeroFlow uçuş rezervasyon ana sayfası: uçan bir yolcu uçağı ve doğrudan uçuş arama formu',
+    },
     liveUrl: 'https://aeroflow-flight-booking.vercel.app',
   },
   {
@@ -215,6 +230,11 @@ export const WORK_PROJECTS: WorkProject[] = [
     },
     tags: ['React 19', 'Vite', 'Supabase Realtime', 'PostgreSQL', 'Clerk Auth', 'Tailwind CSS'],
     imageSrc: '/projects/proj_men_kada.png',
+    imageAlt: {
+      en: 'Men Kada? Arabic trivia game landing page with a green background, cultural illustrations, and a create-game button',
+      ar: 'الصفحة الرئيسية للعبة مين قدا؟ بخلفية خضراء ورسومات تراثية وزر إنشاء لعبة جديدة',
+      tr: 'Men Kada? Arapça bilgi yarışması ana sayfası: yeşil arka plan, kültürel illüstrasyonlar ve oyun oluşturma düğmesi',
+    },
     liveUrl: 'https://men-kada.vercel.app',
   },
   {
@@ -268,6 +288,11 @@ export const WORK_PROJECTS: WorkProject[] = [
     },
     tags: ['HTML5 Semantic', 'CSS Grid Architecture', 'Vanilla JS', 'Vercel Edge', 'Responsive Design'],
     imageSrc: '/projects/proj_eray.png',
+    imageAlt: {
+      en: 'Eray İnşaat corporate homepage featuring a completed building project and Turkish contracting service links',
+      ar: 'الواجهة الرئيسية لموقع إراي للإنشاءات مع مشروع مبنى منجز وروابط خدمات المقاولات',
+      tr: 'Eray İnşaat kurumsal ana sayfası: tamamlanmış bir bina projesi ve taahhüt hizmeti bağlantıları',
+    },
     liveUrl: 'https://eray-insaat-tokat-preview.vercel.app',
   },
   {
@@ -321,6 +346,11 @@ export const WORK_PROJECTS: WorkProject[] = [
     },
     tags: ['Remotion 4.0', 'Motion Canvas', 'OpenAI Whisper', 'ElevenLabs API', 'Python', 'FFmpeg', 'TypeScript'],
     imageSrc: '/projects/proj_alhilal.png',
+    imageAlt: {
+      en: 'AlHilal Reels Studio pipeline diagram showing four stages: voiceover, Whisper timestamp sync, Motion Canvas compositions, and Remotion rendering',
+      ar: 'مخطط مراحل استوديو الهلال لإنتاج الفيديو: التعليق الصوتي، ومزامنة Whisper، ورسوم Motion Canvas، والرندرة عبر Remotion',
+      tr: 'AlHilal Reels Studio video üretim hattı şeması: seslendirme, Whisper zaman senkronizasyonu, Motion Canvas kompozisyonları ve Remotion render',
+    },
     liveUrl: null,
   },
   {
@@ -374,6 +404,11 @@ export const WORK_PROJECTS: WorkProject[] = [
     },
     tags: ['React 19', 'Vite 6', 'GSAP 3.15', 'Lenis Scroll', 'Tailwind CSS v4', 'TypeScript'],
     imageSrc: '/projects/proj_mizan.png',
+    imageAlt: {
+      en: 'Mizan Legal Partners dark editorial homepage with a Turkish legal headline, scales logo, and consultation buttons',
+      ar: 'الواجهة الداكنة لمنصة ميزان للمحاماة مع عنوان قانوني وشعار الميزان وأزرار الاستشارة',
+      tr: 'Mizan Legal Partners koyu editoryal ana sayfası: hukuki başlık, terazi logosu ve danışmanlık düğmeleri',
+    },
     liveUrl: null,
   },
   {
@@ -427,6 +462,11 @@ export const WORK_PROJECTS: WorkProject[] = [
     },
     tags: ['Modern HTML5', 'CSS3 Modules', 'Vanilla JS', 'Vercel Deployment', 'Responsive Design'],
     imageSrc: '/projects/proj_restodent.png',
+    imageAlt: {
+      en: 'Restodent dental clinic homepage with a modern treatment room photo, appointment buttons, and Turkish clinic details',
+      ar: 'الواجهة الرئيسية لعيادات ريستودنت لطب الأسنان مع صورة لغرفة علاج حديثة وأزرار حجز المواعيد وتفاصيل العيادة',
+      tr: 'Restodent diş kliniği ana sayfası: modern tedavi odası fotoğrafı, randevu düğmeleri ve klinik bilgileri',
+    },
     liveUrl: 'https://restodent-tokat-preview.vercel.app',
   },
   {
@@ -480,6 +520,11 @@ export const WORK_PROJECTS: WorkProject[] = [
     },
     tags: ['React 18', 'Vite 6', 'Tailwind CSS', 'Lucide React', 'TypeScript'],
     imageSrc: '/projects/proj_restaurant.png',
+    imageAlt: {
+      en: 'Niğde Yörük Sofrası restaurant homepage with a dark red hero section, traditional Turkish dishes, and menu and table reservation buttons',
+      ar: 'الواجهة الرئيسية لمطعم مائدة يورك مع قسم رئيسي بلون أحمر داكن وأطباق تركية تقليدية وأزرار القائمة وحجز الطاولات',
+      tr: 'Niğde Yörük Sofrası restoran ana sayfası: koyu kırmızı giriş alanı, geleneksel Türk yemekleri, menü ve masa rezervasyon düğmeleri',
+    },
     liveUrl: null,
   },
 ];

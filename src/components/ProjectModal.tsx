@@ -292,13 +292,13 @@ export function ProjectModal({ project, onSelectProject, onClose }: ProjectModal
                   {mountedProject.indexLabel} / {mountedProject.role[lang]}
                 </span>
               </div>
-              <h1
+              <h2
                 id="case-study-title"
                 className={`font-display text-[clamp(2rem,4.5vw,3.9rem)] font-medium tracking-[-0.028em] text-ink ${lang === 'ar' ? 'leading-[1.32]' : 'leading-[1.08]'
                   }`}
               >
                 {mountedProject.title[lang]}
-              </h1>
+              </h2>
               <p
                 className={`mt-6 max-w-2xl text-base md:text-lg text-ink-muted ${lang === 'ar' ? 'leading-[1.85]' : 'leading-[1.65]'
                   }`}
@@ -351,7 +351,7 @@ export function ProjectModal({ project, onSelectProject, onClose }: ProjectModal
             >
               <img
                 src={mountedProject.imageSrc}
-                alt={mountedProject.title[lang]}
+                alt={mountedProject.imageAlt[lang]}
                 width={1280}
                 height={800}
                 className="aspect-[16/10] w-full object-cover"

@@ -17,6 +17,7 @@ export interface ContentSeed {
       email: string;
       location: LocalizedText;
       github: string;
+      instagram: string;
       linkedin: string;
     };
   };
@@ -34,5 +35,6 @@ export interface WorkProject {
   highlights: Record<Language, string[]>;
   tags: string[];
   imageSrc: string;
+  imageAlt: LocalizedText;
   liveUrl: string | null;
 }

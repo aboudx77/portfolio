@@ -270,7 +270,7 @@ export function Hero({ ready }: HeroProps) {
           <source media="(min-width: 768px)" srcSet="/portrait-desktop-light.webp" />
           <img
             src="/portrait-mobile-light.webp"
-            alt={theme === 'light' ? t.hero.portraitAlt : ''}
+            alt={t.hero.portraitAlt}
             aria-hidden={theme !== 'light'}
             width={1024}
             height={851}
@@ -287,7 +287,7 @@ export function Hero({ ready }: HeroProps) {
           <source media="(min-width: 768px)" srcSet="/portrait-desktop-dark.webp" />
           <img
             src="/portrait-mobile-dark.webp"
-            alt={theme === 'dark' ? t.hero.portraitAlt : ''}
+            alt={t.hero.portraitAlt}
             aria-hidden={theme !== 'dark'}
             width={1024}
             height={851}
@@ -319,38 +319,10 @@ export function Hero({ ready }: HeroProps) {
         </span>
       </div>
 
-      {/* Desktop Role & Arrow (Opposite Side) */}
-      <div
-        ref={metaRightRef}
-        className="group pointer-events-auto absolute end-8 lg:end-14 top-[42%] z-20 hidden -translate-y-1/2 md:flex flex-col items-start gap-5 lg:gap-6"
-      >
-        <svg
-          aria-hidden="true"
-          viewBox="0 0 24 24"
-          fill="none"
-          stroke="currentColor"
-          strokeWidth="1.85"
-          strokeLinecap="round"
-          strokeLinejoin="round"
-          className={`size-7 text-accent transition-transform duration-200 ease-out ${
-            dir === 'rtl'
-              ? 'scale-x-[-1] group-hover:-translate-x-0.5 group-hover:translate-y-0.5'
-              : 'group-hover:translate-x-0.5 group-hover:translate-y-0.5'
-          }`}
-        >
-          <path d="M7 7l10 10" />
-          <path d="M17 7v10H7" />
-        </svg>
-        <h1 className="font-sans text-[clamp(1.125rem,1.45vw,1.4rem)] font-normal leading-[1.35] tracking-[-0.01em] text-ink">
-          <span className="block">{t.hero.roleLine1}</span>
-          <span className="block">{t.hero.roleLine2}</span>
-        </h1>
-      </div>
-
       {/* Base Marquee Layer (Chest area on Mobile, Lower knit torso on Desktop) */}
       <div
         dir="ltr"
-        aria-label={profile.nameLocalized[lang]}
+        aria-hidden="true"
         className="pointer-events-none absolute inset-x-0 bottom-[26dvh] md:bottom-[5dvh] z-20 w-full overflow-x-clip select-none"
       >
         {renderMarqueeTrack(marqueeTrackBaseRef, baseMarqueeColor)}
@@ -379,9 +351,12 @@ export function Hero({ ready }: HeroProps) {
       }}
     />
 
-    {/* Mobile Bottom Overlay Info (Arrow + 2-Line Role on start, Rotating 1px Globe on end) */}
-    <div className="absolute inset-x-0 bottom-0 z-[25] flex md:hidden items-end justify-between gap-4 px-5 pb-7">
-      <div className="flex flex-col items-start gap-4 text-[#F6F5F0]">
+    {/* Single page <h1>: arrow + 2-line role on the start side (mobile) / opposite side (desktop), with the full name for assistive tech and crawlers */}
+    <div className="absolute inset-x-0 bottom-0 z-[25] flex items-end justify-between gap-4 px-5 pb-7 md:contents">
+      <h1
+        ref={metaRightRef}
+        className="group pointer-events-auto flex flex-col items-start gap-4 text-[#F6F5F0] md:absolute md:end-8 md:top-[42%] md:z-20 md:-translate-y-1/2 md:gap-5 md:text-ink lg:end-14 lg:gap-6"
+      >
         <svg
           aria-hidden="true"
           viewBox="0 0 24 24"
@@ -390,21 +365,26 @@ export function Hero({ ready }: HeroProps) {
           strokeWidth="1.85"
           strokeLinecap="round"
           strokeLinejoin="round"
-          className={`size-6 text-accent ${dir === 'rtl' ? 'scale-x-[-1]' : ''}`}
+          className={`size-6 text-accent transition-transform duration-200 ease-out md:size-7 ${
+            dir === 'rtl'
+              ? 'scale-x-[-1] group-hover:-translate-x-0.5 group-hover:translate-y-0.5'
+              : 'group-hover:translate-x-0.5 group-hover:translate-y-0.5'
+          }`}
         >
           <path d="M7 7l10 10" />
           <path d="M17 7v10H7" />
         </svg>
-        <h1 className="font-sans text-[15px] font-normal leading-[1.35] tracking-[-0.005em] text-[#F6F5F0]">
+        <span className="font-sans text-[15px] font-normal leading-[1.35] tracking-[-0.005em] md:text-[clamp(1.125rem,1.45vw,1.4rem)] md:tracking-[-0.01em]">
+          <span className="sr-only">{profile.nameLocalized[lang]} — </span>
           <span className="block">{t.hero.roleLine1}</span>
           <span className="block">{t.hero.roleLine2}</span>
-        </h1>
-      </div>
+        </span>
+      </h1>
 
       <WireframeGlobeIcon
         clipId="mobile-hero-globe-clip"
         meridianRefs={mobileMeridianRefs}
-        className="size-[34px] shrink-0 text-[#F6F5F0]/90"
+        className="size-[34px] shrink-0 text-[#F6F5F0]/90 md:hidden"
       />
     </div>
   </section>

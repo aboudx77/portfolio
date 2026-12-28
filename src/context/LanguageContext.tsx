@@ -17,6 +17,32 @@ interface LanguageContextValue {
 
 const STORAGE_KEY = 'portfolio-v2-lang';
 
+const META_COPY: Record<Language, { title: string; description: string; ogLocale: string }> = {
+  en: {
+    title: 'Abdullah Alahmad (عبدالله الأحمد) — Full-Stack Engineer & Web Systems Developer',
+    description:
+      'Abdullah Alahmad (عبدالله الأحمد) — Full-Stack Engineer & Web Systems Developer. Building scalable web platforms, secure APIs, real-time apps & bilingual RTL/LTR interfaces.',
+    ogLocale: 'en_US',
+  },
+  ar: {
+    title: 'عبدالله الأحمد (Abdullah Alahmad) — مطور برمجيات شامل ومهندس نظم ويب',
+    description:
+      'عبدالله الأحمد (Abdullah Alahmad) — مطور برمجيات شامل ومهندس نظم ويب. أبني منصات ويب قابلة للتوسع، وواجهات برمجية آمنة، وتطبيقات لحظية، وواجهات ثنائية اللغة (RTL/LTR).',
+    ogLocale: 'ar_AR',
+  },
+  tr: {
+    title: 'Abdullah Alahmad (عبدالله الأحمد) — Full-Stack Mühendis ve Web Sistemleri Geliştiricisi',
+    description:
+      "Abdullah Alahmad (عبدالله الأحمد) — Full-Stack Mühendis ve Web Sistemleri Geliştiricisi. Ölçeklenebilir web platformları, güvenli API'ler, gerçek zamanlı uygulamalar ve çift dilli RTL/LTR arayüzler geliştiriyor.",
+    ogLocale: 'tr_TR',
+  },
+};
+
+function setMetaContent(selector: string, content: string) {
+  const el = document.querySelector<HTMLMetaElement>(selector);
+  if (el) el.setAttribute('content', content);
+}
+
 const LanguageContext = createContext<LanguageContextValue | undefined>(undefined);
 
 function getInitialLang(): Language {
@@ -43,9 +69,14 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
     root.lang = lang;
     root.dir = dir;
 
-    const name = contentSeed.profile.nameLocalized[lang];
-    const role = contentSeed.profile.title[lang];
-    document.title = `${name} — ${role}`;
+    const meta = META_COPY[lang];
+    document.title = meta.title;
+    setMetaContent('meta[name="description"]', meta.description);
+    setMetaContent('meta[property="og:title"]', meta.title);
+    setMetaContent('meta[property="og:description"]', meta.description);
+    setMetaContent('meta[property="og:locale"]', meta.ogLocale);
+    setMetaContent('meta[name="twitter:title"]', meta.title);
+    setMetaContent('meta[name="twitter:description"]', meta.description);
 
     try {
       window.localStorage.setItem(STORAGE_KEY, lang);
