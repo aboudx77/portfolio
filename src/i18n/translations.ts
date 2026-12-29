@@ -97,8 +97,8 @@ export const UI_COPY: Record<Language, UiStrings> = {
     },
     hero: {
       locationLabel: 'Located in Turkey',
-      roleLine1: 'Full-Stack Engineer',
-      roleLine2: '& Web Systems Developer',
+      roleLine1: 'Computer Engineer',
+      roleLine2: '& Full-Stack Developer',
       portraitAlt: 'Editorial studio portrait of Abdullah Alahmad',
     },
     about: {
@@ -173,8 +173,8 @@ export const UI_COPY: Record<Language, UiStrings> = {
     },
     hero: {
       locationLabel: 'مقيم في تركيا',
-      roleLine1: 'مطور برمجيات شامل',
-      roleLine2: 'ومهندس نظم ويب',
+      roleLine1: 'مهندس حاسوب',
+      roleLine2: 'ومطور ويب متكامل',
       portraitAlt: 'صورة شخصية استوديو لعبد الله الأحمد',
     },
     about: {
@@ -249,8 +249,8 @@ export const UI_COPY: Record<Language, UiStrings> = {
     },
     hero: {
       locationLabel: "Türkiye'de Yaşıyor",
-      roleLine1: 'Full-Stack Mühendis',
-      roleLine2: 've Web Sistemleri Geliştiricisi',
+      roleLine1: 'Bilgisayar Mühendisi',
+      roleLine2: 've Full-Stack Geliştirici',
       portraitAlt: 'Abdullah Alahmad stüdyo portresi',
     },
     about: {

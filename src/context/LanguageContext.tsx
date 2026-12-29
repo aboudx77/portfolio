@@ -19,21 +19,21 @@ const STORAGE_KEY = 'portfolio-v2-lang';
 
 const META_COPY: Record<Language, { title: string; description: string; ogLocale: string }> = {
   en: {
-    title: 'Abdullah Alahmad (عبدالله الأحمد) — Full-Stack Engineer & Web Systems Developer',
+    title: 'Abdullah Alahmad | Computer Engineer & Full-Stack Developer',
     description:
-      'Abdullah Alahmad (عبدالله الأحمد) — Full-Stack Engineer & Web Systems Developer. Building scalable web platforms, secure APIs, real-time apps & bilingual RTL/LTR interfaces.',
+      'Portfolio of Abdullah Alahmad (عبدالله الأحمد), Computer Engineer & Full-Stack Developer. Building scalable web platforms, secure APIs, real-time apps & modern web systems.',
     ogLocale: 'en_US',
   },
   ar: {
-    title: 'عبدالله الأحمد (Abdullah Alahmad) — مطور برمجيات شامل ومهندس نظم ويب',
+    title: 'عبدالله الأحمد | مهندس حاسوب ومطور ويب متكامل',
     description:
-      'عبدالله الأحمد (Abdullah Alahmad) — مطور برمجيات شامل ومهندس نظم ويب. أبني منصات ويب قابلة للتوسع، وواجهات برمجية آمنة، وتطبيقات لحظية، وواجهات ثنائية اللغة (RTL/LTR).',
+      'الموقع الشخصي لعبدالله الأحمد، مهندس حاسوب ومطور ويب متكامل. أبني منصات ويب قابلة للتوسع، وواجهات برمجية آمنة، وتطبيقات لحظية، وأنظمة ويب حديثة.',
     ogLocale: 'ar_AR',
   },
   tr: {
-    title: 'Abdullah Alahmad (عبدالله الأحمد) — Full-Stack Mühendis ve Web Sistemleri Geliştiricisi',
+    title: 'Abdullah Alahmad | Bilgisayar Mühendisi ve Full-Stack Geliştirici',
     description:
-      "Abdullah Alahmad (عبدالله الأحمد) — Full-Stack Mühendis ve Web Sistemleri Geliştiricisi. Ölçeklenebilir web platformları, güvenli API'ler, gerçek zamanlı uygulamalar ve çift dilli RTL/LTR arayüzler geliştiriyor.",
+      "Abdullah Alahmad'ın portfolyosu. Bilgisayar Mühendisi ve Full-Stack Geliştirici. Ölçeklenebilir web platformları, güvenli API'ler, gerçek zamanlı uygulamalar ve modern web sistemleri geliştiriyor.",
     ogLocale: 'tr_TR',
   },
 };
